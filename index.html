@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Furnflips Windsor — Quality Used Furniture</title>
 <meta name="description" content="Furnflips Windsor rescues quality used furniture in Windsor, Ontario. Dressers, coffee tables and solid wood pieces, cleaned up and priced fair.">
+<meta property="og:title" content="Furnflips Windsor — Quality Used Furniture">
+<meta property="og:description" content="Solid wood dressers, coffee tables and more in Windsor, Ontario — cleaned up, priced fair, ready for a second life.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://furnflipswindsor-tech.github.io/">
+<meta property="og:image" content="https://furnflipswindsor-tech.github.io/images/94.jpg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -42,7 +47,7 @@
 </footer>
 
 <script>
-fetch('inventory.json')
+fetch('inventory.json?v=' + Date.now())
   .then(r => r.json())
   .then(data => {
     const wrap = document.getElementById('pieces');
@@ -61,7 +66,7 @@ fetch('inventory.json')
       </article>`).join('');
   })
   .catch(() => {
-    document.getElementById('pieces').innerHTML = '<p>Pieces are loading slowly — message us on Instagram @furnflipswindsor for what is available.</p>';
+    document.getElementById('pieces').innerHTML = '<p>Pieces could not load just now — email furnflipswindsor@gmail.com or message us on Instagram @furnflipswindsor for what is available.</p>';
   });
 </script>
 </body>
