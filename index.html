@@ -23,6 +23,9 @@
   <h2>Available now</h2>
   <div id="pieces" class="grid"><p class="loading">Loading pieces…</p></div>
 
+  <h2>Recently sold</h2>
+  <div id="sold" class="grid"></div>
+
   <section class="services">
     <h2>More ways we can help</h2>
     <ul>
@@ -52,8 +55,8 @@ fetch('inventory.json?v=' + Date.now())
   .then(data => {
     const wrap = document.getElementById('pieces');
     const live = data.pieces.filter(p => p.status === 'available');
-    if (!live.length) { wrap.innerHTML = '<p>Nothing listed right now — check back soon, new pieces land often.</p>'; return; }
-    wrap.innerHTML = live.map(p => `
+    if (!live.length) { wrap.innerHTML = '<p>Nothing listed right now — check back soon, new pieces land often.</p>'; }
+    else wrap.innerHTML = live.map(p => `
       <article class="card">
         ${p.photo ? `<img src="${p.photo}" alt="${p.title}" loading="lazy" onerror="this.remove()">` : ''}
         <div class="card-body">
@@ -62,6 +65,15 @@ fetch('inventory.json?v=' + Date.now())
           <p>${p.description}</p>
           ${p.dimensions ? `<p class="dims">${p.dimensions}</p>` : ''}
           <a class="btn" href="${p.marketplace}" target="_blank" rel="noopener">See the listing &amp; message us</a>
+        </div>
+      </article>`).join('');
+    const soldWrap = document.getElementById('sold');
+    soldWrap.innerHTML = (data.sold || []).map(p => `
+      <article class="card sold-card">
+        ${p.photo ? `<img src="${p.photo}" alt="${p.title}" loading="lazy" onerror="this.remove()">` : ''}
+        <div class="card-body">
+          <h3>${p.title} <span class="num">— #${p.id}</span></h3>
+          <p class="price">$${p.price} <span class="sold-badge">SOLD</span></p>
         </div>
       </article>`).join('');
   })

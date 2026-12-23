@@ -21,3 +21,5 @@ h2 { border-bottom:2px solid var(--accent); padding-bottom:.3rem; }
 .contact a { color:var(--accent); }
 footer { text-align:center; color:var(--muted); padding:1.5rem 1rem 2.5rem; font-size:.92rem; }
 .loading { color:var(--muted); }
+.sold-card img { filter:saturate(.75); }
+.sold-badge { background:#7a2e1d; color:#fff; font-size:.8rem; padding:.15rem .5rem; border-radius:6px; vertical-align:middle; letter-spacing:1px; }

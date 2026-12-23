@@ -1,1 +1,91 @@
-{"pieces":[{"description":"Cream distressed finish with white tops, ornate silver pulls and dovetailed drawers. Dresser with tall shaped mirror plus matching desk. One small scuff on the desk side, shown in the listing photos.","dimensions":"Dresser 55\" L × 18\" D × 30.5\" H plus mirror · Desk 44.5\" L × 18\" D × 30.5\" H","id":94,"marketplace":"https://www.facebook.com/marketplace/item/4659987454269664","photo":"images/94.jpg","price":200,"status":"available","title":"Kroehler French Provincial Dresser, Mirror & Desk Set"},{"description":"Dark walnut with brass Chippendale pulls. 8-drawer dresser (some fronts are false) with matching 2-drawer nightstand. Light scratches, drawers slide well.","dimensions":"Dresser 62\" L × 18\" D × 32\" H · Nightstand 24\" × 16\"","id":92,"marketplace":"https://www.facebook.com/marketplace/item/2159048581390674","photo":"images/92.jpg","price":140,"status":"available","title":"Walnut Dresser & Nightstand Set"},{"description":"Solid wood lectern, great for a home office, studio or event space.","dimensions":"","id":52,"marketplace":"https://www.facebook.com/marketplace/item/1735175374914784","photo":"images/52.jpg","price":20,"status":"available","title":"Wood Lectern"}],"updated":"2026-12-23"}
+{
+  "pieces": [
+    {
+      "description": "Cream distressed finish with white tops, ornate silver pulls and dovetailed drawers. Dresser with tall shaped mirror plus matching desk. One small scuff on the desk side, shown in the listing photos.",
+      "dimensions": "Dresser 55\" L \u00d7 18\" D \u00d7 30.5\" H plus mirror \u00b7 Desk 44.5\" L \u00d7 18\" D \u00d7 30.5\" H",
+      "id": 94,
+      "marketplace": "https://www.facebook.com/marketplace/item/4659987454269664",
+      "photo": "images/94.jpg",
+      "price": 200,
+      "status": "available",
+      "title": "Kroehler French Provincial Dresser, Mirror & Desk Set"
+    },
+    {
+      "description": "Dark walnut with brass Chippendale pulls. 8-drawer dresser (some fronts are false) with matching 2-drawer nightstand. Light scratches, drawers slide well.",
+      "dimensions": "Dresser 62\" L \u00d7 18\" D \u00d7 32\" H \u00b7 Nightstand 24\" \u00d7 16\"",
+      "id": 92,
+      "marketplace": "https://www.facebook.com/marketplace/item/2159048581390674",
+      "photo": "images/92.jpg",
+      "price": 140,
+      "status": "available",
+      "title": "Walnut Dresser & Nightstand Set"
+    },
+    {
+      "description": "Solid wood lectern, great for a home office, studio or event space.",
+      "dimensions": "",
+      "id": 52,
+      "marketplace": "https://www.facebook.com/marketplace/item/1735175374914784",
+      "photo": "images/52.jpg",
+      "price": 20,
+      "status": "available",
+      "title": "Wood Lectern"
+    }
+  ],
+  "updated": "2026-12-23",
+  "sold": [
+    {
+      "id": 82,
+      "title": "Solid Oak Lift-Top Coffee Table",
+      "price": 220,
+      "photo": "images/82.jpg"
+    },
+    {
+      "id": 93,
+      "title": "Solid Pine Buffet Sideboard",
+      "price": 180,
+      "photo": "images/93.jpg"
+    },
+    {
+      "id": 91,
+      "title": "Palliser Oak Armoire Dresser",
+      "price": 140,
+      "photo": "images/91.jpg"
+    },
+    {
+      "id": 78,
+      "title": "Kroehler French Provincial Highboy",
+      "price": 140,
+      "photo": "images/78.jpg"
+    },
+    {
+      "id": 89,
+      "title": "King Sleigh Bed & Chest Set",
+      "price": 100,
+      "photo": "images/89.jpg"
+    },
+    {
+      "id": 86,
+      "title": "Vintage Dresser",
+      "price": 100,
+      "photo": "images/86.jpg"
+    },
+    {
+      "id": 83,
+      "title": "Dark Wood Tallboy Dresser",
+      "price": 65,
+      "photo": "images/83.jpg"
+    },
+    {
+      "id": 90,
+      "title": "Wood Sideboard",
+      "price": 60,
+      "photo": "images/90.jpg"
+    },
+    {
+      "id": 85,
+      "title": "Palliser Credenza",
+      "price": 60,
+      "photo": "images/85.jpg"
+    }
+  ]
+}
