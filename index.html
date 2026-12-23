@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Furnflips Windsor — Quality Used Furniture</title>
+<meta name="description" content="Furnflips Windsor rescues quality used furniture in Windsor, Ontario. Dressers, coffee tables and solid wood pieces, cleaned up and priced fair.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Furnflips Windsor</h1>
+  <p class="tagline">Quality used furniture, rescued and resold in Windsor, Ontario.</p>
+  <p class="sub">Solid wood dressers, coffee tables and more — cleaned up, priced fair, ready for a second life.</p>
+</header>
+
+<main>
+  <h2>Available now</h2>
+  <div id="pieces" class="grid"><p class="loading">Loading pieces…</p></div>
+
+  <section class="services">
+    <h2>More ways we can help</h2>
+    <ul>
+      <li><strong>Furniture assembly</strong> — flat-pack put together for you.</li>
+      <li><strong>Furnflips Finds</strong> — looking for something specific? We hunt it down.</li>
+      <li><strong>We Sell It For You</strong> — consignment listing for your piece.</li>
+      <li><strong>Free single-piece removal</strong> — message us a photo of a solid piece you need gone.</li>
+    </ul>
+    <p>Delivery available in Windsor for $20 — deposit required.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Get in touch</h2>
+    <p>Email: <a href="mailto:furnflipswindsor@gmail.com">furnflipswindsor@gmail.com</a></p>
+    <p>Instagram: <a href="https://www.instagram.com/furnflipswindsor">@furnflipswindsor</a></p>
+    <p>Pickup in Windsor, arranged privately once we chat.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Furnflips Windsor · Windsor, Ontario</p>
+</footer>
+
+<script>
+fetch('inventory.json')
+  .then(r => r.json())
+  .then(data => {
+    const wrap = document.getElementById('pieces');
+    const live = data.pieces.filter(p => p.status === 'available');
+    if (!live.length) { wrap.innerHTML = '<p>Nothing listed right now — check back soon, new pieces land often.</p>'; return; }
+    wrap.innerHTML = live.map(p => `
+      <article class="card">
+        ${p.photo ? `<img src="${p.photo}" alt="${p.title}" loading="lazy" onerror="this.remove()">` : ''}
+        <div class="card-body">
+          <h3>${p.title} <span class="num">— #${p.id}</span></h3>
+          <p class="price">$${p.price}</p>
+          <p>${p.description}</p>
+          ${p.dimensions ? `<p class="dims">${p.dimensions}</p>` : ''}
+          <a class="btn" href="${p.marketplace}" target="_blank" rel="noopener">See the listing &amp; message us</a>
+        </div>
+      </article>`).join('');
+  })
+  .catch(() => {
+    document.getElementById('pieces').innerHTML = '<p>Pieces are loading slowly — message us on Instagram @furnflipswindsor for what is available.</p>';
+  });
+</script>
+</body>
+</html>
