@@ -11,16 +11,6 @@
       "title": "Kroehler French Provincial Dresser, Mirror & Desk Set"
     },
     {
-      "description": "Dark walnut with brass Chippendale pulls. 8-drawer dresser (some fronts are false) with matching 2-drawer nightstand. Light scratches, drawers slide well.",
-      "dimensions": "Dresser 62\" L \u00d7 18\" D \u00d7 32\" H \u00b7 Nightstand 24\" \u00d7 16\"",
-      "id": 92,
-      "marketplace": "https://www.facebook.com/marketplace/item/2159048581390674",
-      "photo": "images/92.jpg",
-      "price": 140,
-      "status": "available",
-      "title": "Walnut Dresser & Nightstand Set"
-    },
-    {
       "description": "Solid wood lectern, great for a home office, studio or event space.",
       "dimensions": "",
       "id": 52,
@@ -31,8 +21,14 @@
       "title": "Wood Lectern"
     }
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "sold": [
+    {
+      "id": 92,
+      "title": "Walnut Dresser & Nightstand Set",
+      "price": 140,
+      "photo": "images/92.jpg"
+    },
     {
       "id": 82,
       "title": "Solid Oak Lift-Top Coffee Table",
