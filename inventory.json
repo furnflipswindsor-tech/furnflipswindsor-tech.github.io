@@ -1,10 +1,30 @@
 {
   "pieces": [
     {
+      "id": 96,
+      "title": "Solid Wood Dresser with Mirror & Nightstand",
+      "price": 120,
+      "photo": "images/96.jpg",
+      "marketplace": "https://www.facebook.com/marketplace/item/1914367983026231",
+      "description": "Old solid wood dresser with mirror and matching nightstand. Warm dark finish, brass hardware, carved shell detail. All drawers open and close, lined inside. Sturdy and heavy, built to last.",
+      "dimensions": "Dresser approx. 54\" W x 16\" D x 31\" H plus mirror · Nightstand approx. 24\" W x 24\" H",
+      "status": "available"
+    },
+    {
+      "id": 95,
+      "title": "Ornate Carved Coffee Table & End Table Set",
+      "price": 50,
+      "photo": "images/95.jpg",
+      "marketplace": "https://www.facebook.com/marketplace/item/1201295346130582",
+      "description": "Matching ornate carved coffee table and end table set in a light washed finish. Very sturdy, with some scratches on top of the coffee table shown in the photos.",
+      "dimensions": "Coffee table approx. 51\" L x 30\" W x 20\" H · End table approx. 27\" x 27\" x 25.5\" H",
+      "status": "available"
+    },
+    {
       "description": "Cream distressed finish with white tops, ornate silver pulls and dovetailed drawers. Dresser with tall shaped mirror plus matching desk. One small scuff on the desk side, shown in the listing photos.",
-      "dimensions": "Dresser 55\" L \u00d7 18\" D \u00d7 30.5\" H plus mirror \u00b7 Desk 44.5\" L \u00d7 18\" D \u00d7 30.5\" H",
+      "dimensions": "Dresser 55\" L × 18\" D × 30.5\" H plus mirror · Desk 44.5\" L × 18\" D × 30.5\" H",
       "id": 94,
-      "marketplace": "https://www.facebook.com/marketplace/item/4659987454269664",
+      "marketplace": "https://www.facebook.com/marketplace/item/2283478589234531",
       "photo": "images/94.jpg",
       "price": 200,
       "status": "available",
@@ -14,14 +34,14 @@
       "description": "Solid wood lectern, great for a home office, studio or event space.",
       "dimensions": "",
       "id": 52,
-      "marketplace": "https://www.facebook.com/marketplace/item/1735175374914784",
+      "marketplace": "https://www.facebook.com/marketplace/item/1881221409672241",
       "photo": "images/52.jpg",
       "price": 20,
       "status": "available",
       "title": "Wood Lectern"
     }
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "sold": [
     {
       "id": 92,
