@@ -1,6 +1,16 @@
 {
   "pieces": [
     {
+      "id": 98,
+      "title": "Palliser 7-Drawer Oak Dresser",
+      "price": 100,
+      "photo": "images/98.jpg",
+      "marketplace": "https://www.facebook.com/marketplace/item/4363078060502505",
+      "description": "Palliser 7-drawer dresser in a warm oak finish, in good shape. Brass hardware, all drawers open and close smooth, clean inside. Lots of storage.",
+      "dimensions": "Approx. 59\" W x 16\" D x 31\" H",
+      "status": "available"
+    },
+    {
       "id": 97,
       "title": "Wood Secretary Desk with Drop Front & 3 Drawers",
       "price": 80,
